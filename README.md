@@ -2,13 +2,13 @@
 
 ## 🚀 About Me
 
-I'm a **Senior AI and Full-Stack Engineer** with 6+ years delivering enterprise-grade systems across AI, cloud, and product development. I specialize in **Generative AI and RAG architecture**: building document ingestion pipelines, AI chatbots, and intelligent search systems with Azure OpenAI, Azure AI Search, and Semantic Kernel.
+I'm a **Senior AI and Full-Stack Engineer** with 6+ years building enterprise software across Generative AI, design systems, and developer tooling, most of it embedded with enterprise clients. I specialize in **Generative AI and RAG architecture**: building document ingestion pipelines, AI chatbots, and intelligent search systems with Azure OpenAI, Azure AI Search, and Semantic Kernel.
 
-At **T-Mobile (via IBM)** I lead an 18 person cross-platform engineering team building **Arrow**, T-Mobile's enterprise design system across web, iOS, and Android. Before that I led T-Mobile's **enterprise GitHub Copilot rollout**, growing adoption to roughly **6,000 developers**, building automated access management, and running value stream mapping and training programs across the organization.
+At **T-Mobile (via IBM)** I'm the technical lead for **Arrow**, T-Mobile's enterprise design system across web, iOS, and Android. I lead a cross-platform engineering team of about 15, oversee technical decisions across the design system, and own the web SDK, where we converted the entire component library to Web Components. Before that I led T-Mobile's **enterprise GitHub Copilot rollout**, growing adoption to roughly **6,000 developers**, building automated access management, and running value stream mapping and training programs across the organization.
 
 Outside of enterprise work, I built the complete React frontend for **Gexbot**, a real-time options-analytics platform with live WebSocket data streaming that serves a 10,000+ trading community.
 
-I'm a hands-on lead, comfortable going deep on architecture, shipping code, and running teams. I'm currently looking to bring this to a product-focused company where I can build something that compounds over time.
+I'm a hands-on lead, comfortable going deep on architecture, shipping code, and working directly with clients and stakeholders. I'm currently looking to bring this to a product-focused company where I can build something that compounds over time.
 
 ---
 
@@ -31,12 +31,6 @@ I'm a hands-on lead, comfortable going deep on architecture, shipping code, and 
 - **Description:** A production-grade reference Model Context Protocol (MCP) server in TypeScript: one transport-agnostic core serving tools, resources, and prompts over two transports (stdio and Streamable HTTP), backed by a validated data layer, a real test suite, Docker, and CI.
 - **Ideal For:** Developers building or templating their own MCP server with clean, testable architecture.
 - **GitHub Repository:** [derekhuynen-mcp-server](https://github.com/derekhuynen/derekhuynen-mcp-server)
-
-### 🤖 LinkedIn AI Auto Poster
-
-- **Description:** An autonomous Azure pipeline that writes, illustrates, and ships LinkedIn posts on a schedule, with a Next.js dashboard to browse what it has shipped and watch it generate a sample post live.
-- **Ideal For:** Professionals looking to maintain an active digital presence while saving time.
-- **GitHub Repository:** [linkedin-ai-auto-poster](https://github.com/derekhuynen/linkedin-ai-auto-poster)
 
 ---
 
